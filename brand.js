@@ -1,0 +1,1 @@
+window.BRAND={"slug": "alma-spa-madinah", "latin": "ALMA", "primary": "#33381c", "paper": "#fdf8e9", "accent": "#926d20", "font": "Brand", "services": ["العناية بالشعر", "تنظيف البشرة", "العناية بالجسم", "الرموش والحواجب", "بديكير ومانيكير", "المكياج"], "name": "ألما سبا", "wa": "https://wa.me/966590050042"};
